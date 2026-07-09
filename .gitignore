@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Word documents (TFM document, not code)
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large for git)
+*.ndpi
+*.svs
+*.tif
+*.tiff
+*.parquet
+*.h5
+*.pt
+*.pth
+*.npy
+*.npz
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
